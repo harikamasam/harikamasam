@@ -18,9 +18,6 @@ Python • Java • C++ • React • FastAPI • SQL
 🔹 **[Distributed Rate Limiter & API Gateway](https://github.com/harikamasam/distributed-rate-limiter-gateway)** — 
 An asynchronous API gateway implementing Token Bucket rate limiting with Redis and atomic Lua scripts to maintain consistent request limits across concurrent instances.
 
-🔹 RouteLLM – Intelligent LLM Gateway
-
-An intelligent LLM gateway featuring explainable model routing, asynchronous provider execution, caching, retries, and agent evaluation with deterministic benchmarks.
 
 🔹 **[RouteLLM – Intelligent LLM Gateway](https://github.com/harikamasam/RouteLLM)** — An intelligent LLM gateway featuring explainable model routing, asynchronous provider execution, caching, retries, and agent evaluation with deterministic benchmarks.
 
