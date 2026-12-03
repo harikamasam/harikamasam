@@ -15,11 +15,15 @@ I'm Harika, an AI undergraduate exploring software engineering through projects,
 Python • Java • C++ • React • FastAPI • SQL
 
 ## Featured Projects
-🔹 **[Distributed Rate Limiter & API Gateway](https://github.com/harikamasam/distributed-rate-limiter-gateway)** — Distributed API rate limiter using the Token Bucket algorithm, Redis, and atomic Lua scripting to prevent race conditions under concurrent load.
+🔹 **[Distributed Rate Limiter & API Gateway](https://github.com/harikamasam/distributed-rate-limiter-gateway)** — 
+An asynchronous API gateway implementing Token Bucket rate limiting with Redis and atomic Lua scripts to maintain consistent request limits across concurrent instances.
 
-🔹 **[AskPDF](https://github.com/harikamasam/Ask-PDF)** — RAG-powered document Q&A system that lets users upload PDFs and get accurate, hallucination-resistant answers via semantic search and real-time streaming.
+🔹 RouteLLM – Intelligent LLM Gateway
 
-🔹 **[TruthShield](https://github.com/harikamasam/TruthShield)** — AI-powered content analysis platform generating explainable trust and credibility reports using a weighted signal-scoring pipeline.
+An intelligent LLM gateway featuring explainable model routing, asynchronous provider execution, caching, retries, and agent evaluation with deterministic benchmarks.
+
+🔹 **[RouteLLM – Intelligent LLM Gateway](https://github.com/harikamasam/RouteLLM)** — An intelligent LLM gateway featuring explainable model routing, asynchronous provider execution, caching, retries, and agent evaluation with deterministic benchmarks.
+
 ## Connect With Me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/harika-masam)
 
